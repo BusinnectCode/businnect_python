@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "businnect"
+version = "0.0.3"
+description = "Businnect SDK for Python: posts, comments, votes, blog articles, image uploads, group messages and outbound webhooks."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Businnect", email = "support@businnect.com" }]
+requires-python = ">=3.9"
+dependencies = ["requests>=2.32.0", "pydantic>=2.0.0"]
+
+[project.urls]
+Homepage = "https://docs.businnect.com/developers/api/"
+Repository = "https://github.com/BusinnectCode/businnect_python"
+
+[tool.setuptools]
+packages = ["businnect", "businnect.resources", "businnect.schemas"]
